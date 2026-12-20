@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neural Network Image Classifier</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="network.js" defer></script>
+    <script src="demo.js" defer></script>
+</head>
+<body>
+    <h1>Neural Network Image Classifier</h1>
+    <button disabled>Generate Random Classification</button>
+    <p id="error" role="alert"></p>
+    <div id="result" hidden aria-live="polite">
+        <canvas width="28" height="28" aria-label="Handwritten digit"></canvas>
+        <p>Prediction: <span id="prediction"></span></p>
+        <p>Actual digit: <span id="actual"></span></p>
+        <p>Confidence: <span id="confidence"></span></p>
+    </div>
+</body>
+</html>
